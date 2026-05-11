@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Toolbox</title>
+  <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <p class="eyebrow">Flask + Gemini API</p>
+      <h1>AI Toolbox</h1>
+      <p class="subtitle">Metinleri özetle, görselleri kısa ve anlaşılır şekilde analiz et.</p>
+    </header>
+
+    <div class="tool-grid">
+      <section class="card">
+        <div class="card-header">
+          <span class="badge">01</span>
+          <div>
+            <h2>Metin Özetleme</h2>
+            <p>Uzun metni kısa bir özete dönüştür.</p>
+          </div>
+        </div>
+
+        <label for="textInput">Metin</label>
+        <textarea id="textInput" placeholder="Özetlenecek metni buraya yaz..."></textarea>
+
+        <button id="summarizeButton" type="button">Özetle</button>
+
+        <div class="result" id="summaryResult" aria-live="polite">
+          Sonuç burada görünecek.
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <span class="badge">02</span>
+          <div>
+            <h2>Görsel Analiz</h2>
+            <p>Bir görsel yükle ve görselin hakkında kısa analiz al.</p>
+          </div>
+        </div>
+
+        <label for="imageInput">Görsel</label>
+        <input id="imageInput" type="file" accept="image/*">
+
+        <div class="preview" id="imagePreview">
+          <span>Önizleme burada görünecek.</span>
+        </div>
+
+        <button id="imageButton" type="button">Analiz Et</button>
+
+        <div class="result" id="imageResult" aria-live="polite">
+          Sonuç burada görünecek.
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="static/script.js"></script>
+</body>
+</html>
